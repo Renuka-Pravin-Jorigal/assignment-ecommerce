@@ -1,0 +1,12 @@
+.container {
+  margin-top: 120px;
+}
+
+.display-1 {
+  font-size: 90px;
+}
+
+.btn {
+  min-width: 160px;
+  border-radius: 10px;
+}

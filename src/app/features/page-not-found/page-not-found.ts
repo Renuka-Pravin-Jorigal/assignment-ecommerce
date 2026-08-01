@@ -1,0 +1,16 @@
+import { Component } from '@angular/core';
+import { Router, RouterLink } from '@angular/router';
+
+@Component({
+  selector: 'app-page-not-found',
+  imports: [RouterLink],
+  templateUrl: './page-not-found.html',
+  styleUrl: './page-not-found.css',
+})
+export class PageNotFound {
+  constructor(private router: Router) {}
+
+  goBack() {
+    window.history.back();
+  }
+}

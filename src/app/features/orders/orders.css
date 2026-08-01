@@ -1,0 +1,30 @@
+.order-image {
+  height: 110px;
+  object-fit: contain;
+}
+
+.card {
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.card-header {
+  border-bottom: 1px solid #eee;
+}
+
+.badge {
+  font-size: 13px;
+  border-radius: 20px;
+}
+
+.btn {
+  border-radius: 8px;
+}
+
+h5 {
+  font-weight: 600;
+}

@@ -1,1 +1,45 @@
-/* You can add global styles to this file, and also import other style files */
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+body {
+  margin: 0;
+  background-color: #f8f9fa;
+  background-image: radial-gradient(#fcbd00 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.btn-edit {
+  background-color: #fcbd00;
+  color: black;
+  border: whitesmoke;
+}
+
+.btn-edit:hover {
+  background-color: black;
+  color: white;
+}
+
+.btn-login {
+  background-color: black;
+  color: white;
+}
+
+.btn-login:hover {
+  background-color: #fcbd00;
+  color: black;
+}
+
+.form-check-input {
+  border-color: #f9d76f;
+  cursor: pointer;
+}
+.form-check-input:checked {
+  background-color: #020202;
+  border-color: #0c0c0c;
+}
+.form-check-input:focus {
+  box-shadow: 0 0 0 0.25rem #f9de8c;
+  border: black;
+}

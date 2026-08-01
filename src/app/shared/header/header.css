@@ -1,0 +1,33 @@
+.navbar {
+  background-color: #fcbd00 !important;
+  width: 100%;
+}
+.active {
+  color: #0d6efd;
+  font-weight: 600;
+  border-bottom: 2px solid #0d6efd;
+}
+.nav-link {
+  cursor: pointer;
+}
+
+.nav-link:hover {
+  color: black !important;
+  font-weight: bold;
+}
+
+.badge {
+  font-size: 10px;
+}
+.active {
+  color: #0d6efd;
+  font-weight: 600;
+  border-bottom: 2px solid #0d6efd;
+}
+.fw-bold {
+  color: white;
+}
+
+.fw-bold:hover {
+  color: black;
+}

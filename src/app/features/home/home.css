@@ -1,0 +1,68 @@
+.form-check-label {
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.card {
+  transition: all 0.25s ease;
+  height: 100%;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+  height: 180px;
+  object-fit: contain;
+  padding: 15px;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.card-text {
+  min-height: 55px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #555;
+  flex-grow: 1;
+}
+
+.add-cart-btn {
+  min-width: 90px;
+}
+
+.quantity-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.quantity-btn {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  padding: 0;
+}
+
+.card-footer-section {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price {
+  margin: 0;
+  font-weight: 600;
+  font-size: 1.1rem;
+}

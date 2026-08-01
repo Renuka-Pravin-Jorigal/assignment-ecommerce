@@ -5,7 +5,8 @@
     "image": "smartphone.jpg",
     "description": "A high-end smartphone with a powerful processor and excellent camera.",
     "price": 699.99,
-    "category": "Electronics"
+    "category": "Electronics",
+    "featured": true
   },
   {
     "id": 2,
@@ -13,7 +14,8 @@
     "image": "laptop.jpg",
     "description": "A lightweight laptop with a long battery life and high-resolution display.",
     "price": 999.99,
-    "category": "Electronics"
+    "category": "Electronics",
+    "featured": true
   },
   {
     "id": 3,
@@ -21,7 +23,8 @@
     "image": "smartwatch.jpg",
     "description": "A stylish smartwatch with fitness tracking and notification features.",
     "price": 199.99,
-    "category": "Electronics"
+    "category": "Electronics",
+    "featured": true
   },
   {
     "id": 4,
@@ -29,7 +32,8 @@
     "image": "headphones.jpg",
     "description": "Noise-cancelling headphones with superior sound quality.",
     "price": 149.99,
-    "category": "Electronics"
+    "category": "Electronics",
+    "featured": false
   },
   {
     "id": 5,
@@ -37,7 +41,8 @@
     "image": "tablet.jpg",
     "description": "A versatile tablet with a large screen and powerful performance.",
     "price": 499.99,
-    "category": "Electronics"
+    "category": "Electronics",
+    "featured": false
   },
   {
     "id": 6,
@@ -45,7 +50,8 @@
     "image": "camera.jpg",
     "description": "A digital camera with high resolution and multiple shooting modes.",
     "price": 299.99,
-    "category": "Electronics"
+    "category": "Electronics",
+    "featured": false
   },
   {
     "id": 7,
@@ -53,7 +59,8 @@
     "image": "bluetooth_speaker.jpg",
     "description": "A portable Bluetooth speaker with excellent sound quality.",
     "price": 79.99,
-    "category": "Electronics"
+    "category": "Electronics",
+    "featured": false
   },
   {
     "id": 8,
@@ -61,7 +68,8 @@
     "image": "gaming_console.jpg",
     "description": "A next-generation gaming console with stunning graphics and fast performance.",
     "price": 499.99,
-    "category": "Electronics"
+    "category": "Electronics",
+    "featured": true
   },
   {
     "id": 9,
@@ -69,7 +77,8 @@
     "image": "e_reader.jpg",
     "description": "A lightweight e-reader with a high-resolution display and long battery life.",
     "price": 129.99,
-    "category": "Electronics"
+    "category": "Electronics",
+    "featured": false
   },
   {
     "id": 10,
@@ -77,7 +86,8 @@
     "image": "smart_tv.jpg",
     "description": "A 4K Smart TV with streaming capabilities and voice control.",
     "price": 799.99,
-    "category": "Electronics"
+    "category": "Electronics",
+    "featured": true
   },
   {
     "id": 11,
@@ -85,7 +95,8 @@
     "image": "wireless_charger.jpg",
     "description": "A fast wireless charger compatible with multiple devices.",
     "price": 39.99,
-    "category": "Electronics"
+    "category": "Electronics",
+    "featured": false
   },
   {
     "id": 12,
@@ -93,7 +104,8 @@
     "image": "vr_headset.jpg",
     "description": "An immersive VR headset with high-resolution display and motion tracking.",
     "price": 399.99,
-    "category": "Electronics"
+    "category": "Electronics",
+    "featured": true
   },
   {
     "id": 13,
@@ -101,7 +113,8 @@
     "image": "fitness_tracker.jpg",
     "description": "A fitness tracker with heart rate monitoring and GPS.",
     "price": 99.99,
-    "category": "Electronics"
+    "category": "Electronics",
+    "featured": false
   },
   {
     "id": 14,
@@ -109,7 +122,8 @@
     "image": "drone.jpg",
     "description": "A high-performance drone with 4K camera and long flight time.",
     "price": 599.99,
-    "category": "Electronics"
+    "category": "Electronics",
+    "featured": true
   },
   {
     "id": 15,
@@ -117,7 +131,8 @@
     "image": "portable_hard_drive.jpg",
     "description": "A portable hard drive with large storage capacity and fast transfer speeds.",
     "price": 89.99,
-    "category": "Electronics"
+    "category": "Electronics",
+    "featured": false
   },
   {
     "id": 16,
@@ -125,7 +140,8 @@
     "image": "smart_home_hub.jpg",
     "description": "A smart home hub that connects and controls various smart devices.",
     "price": 149.99,
-    "category": "Electronics"
+    "category": "Electronics",
+    "featured": false
   },
   {
     "id": 17,
@@ -133,7 +149,8 @@
     "image": "action_camera.jpg",
     "description": "A rugged action camera with 4K recording and waterproof design.",
     "price": 249.99,
-    "category": "Electronics"
+    "category": "Electronics",
+    "featured": false
   },
   {
     "id": 18,
@@ -141,7 +158,8 @@
     "image": "electric_scooter.jpg",
     "description": "A foldable electric scooter with long battery life and fast speed.",
     "price": 399.99,
-    "category": "Electronics"
+    "category": "Electronics",
+    "featured": false
   },
   {
     "id": 19,
@@ -149,7 +167,8 @@
     "image": "smart_light_bulb.jpg",
     "description": "A smart light bulb with adjustable brightness and color settings.",
     "price": 29.99,
-    "category": "Electronics"
+    "category": "Electronics",
+    "featured": false
   },
   {
     "id": 20,
@@ -157,6 +176,7 @@
     "image": "robot_vacuum.jpg",
     "description": "A robot vacuum with powerful suction and smart navigation.",
     "price": 299.99,
-    "category": "Electronics"
+    "category": "Electronics",
+    "featured": true
   }
 ]

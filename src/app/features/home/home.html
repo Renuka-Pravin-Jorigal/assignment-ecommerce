@@ -1,0 +1,64 @@
+<div class="container-fluid px-5 mt-4">
+  <div class="row mt-3 mb-4">
+    <div class="col d-flex justify-content-end align-items-center">
+      <div class="form-check form-switch">
+        <input
+          class="form-check-input"
+          type="checkbox"
+          id="featuredToggle"
+          (change)="toggleFeatured($event)"
+        />
+        <label class="form-check-label ms-2" for="featuredToggle"> Show Featured </label>
+      </div>
+    </div>
+  </div>
+  <div class="row g-4 justify-content-center">
+    @for (product of filteredProducts; track product.id) {
+      <div class="col-xl-3 col-lg-3 col-md-4 col-sm-6">
+        <div class="card h-100">
+          <img [src]="'images/' + product.image" [alt]="product.title" class="card-img-top p-3" />
+
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">
+              {{ product.title }}
+            </h5>
+
+            <p class="card-text">
+              {{ product.description }}
+            </p>
+            <div class="card-footer-section mt-4">
+              <h6 class="price mb-0">{{ product.price | currency }}</h6>
+
+              @if (getQuantity(product) === 0) {
+                <button
+                  class="btn btn-edit add-cart-btn btn-sm add-cart-btn"
+                  (click)="addToCart(product)"
+                >
+                  Add to Cart
+                </button>
+              } @else {
+                <div class="quantity-container">
+                  <button
+                    class="btn btn-outline-danger btn-sm quantity-btn"
+                    (click)="decreaseQuantity(product)"
+                  >
+                    -
+                  </button>
+
+                  <span>{{ getQuantity(product) }}</span>
+
+                  <button
+                    class="btn btn-outline-success btn-sm quantity-btn"
+                    (click)="increaseQuantity(product)"
+                  >
+                    +
+                  </button>
+                </div>
+              }
+            </div>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>
